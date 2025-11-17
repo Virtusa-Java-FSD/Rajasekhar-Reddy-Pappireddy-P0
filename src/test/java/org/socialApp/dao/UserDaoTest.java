@@ -17,7 +17,6 @@ public class UserDaoTest {
         u.setFullName("Some Name");
         u.setEmail("unique001@gmaill.com");
         u.setPasswordHash("123456");
-
         boolean result = dao.insertUser(u);
         assertTrue(result);
     }
