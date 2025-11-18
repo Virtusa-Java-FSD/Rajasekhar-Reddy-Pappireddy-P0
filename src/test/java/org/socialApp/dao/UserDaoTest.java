@@ -13,10 +13,10 @@ public class UserDaoTest {
         UserDao dao = new UserDao();
 
         User u = new User();
-        u.setUsername("uniqueUser002");
-        u.setFullName("Some Name");
-        u.setEmail("unique001@gmaill.com");
-        u.setPasswordHash("123456");
+        u.setUsername("uniqueUser004");
+        u.setFullName("Some Nameee");
+        u.setEmail("unique004@gmaill.com");
+        u.setPasswordHash("12345678");
         boolean result = dao.insertUser(u);
         assertTrue(result);
     }
@@ -28,5 +28,4 @@ public class UserDaoTest {
         assertNotNull(result);
         assertEquals("raja", result.getUsername());
     }
-
 }

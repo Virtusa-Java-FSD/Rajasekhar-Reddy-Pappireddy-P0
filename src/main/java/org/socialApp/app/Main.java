@@ -4,7 +4,6 @@ import org.socialApp.service.*;
 import org.socialApp.model.User;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-
 import java.util.Optional;
 import java.util.Scanner;
 
@@ -20,7 +19,6 @@ public class Main {
         Scanner sc = new Scanner(System.in);
 
         while (true) {
-
             System.out.println("1) Register");
             System.out.println("2) Login");
             System.out.print("Choose: ");

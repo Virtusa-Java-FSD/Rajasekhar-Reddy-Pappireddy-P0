@@ -25,11 +25,10 @@ public class PostDao {
         Document doc = new Document("userId", userId)
                 .append("content", content)
                 .append("timestamp", System.currentTimeMillis())
-                .append("likes", new ArrayList<Long>());  // start with empty likes list
+                .append("likes", new ArrayList<Long>());
         posts.insertOne(doc);
     }
 
-    // View all posts (with ID + like count)
     public List<String> getAllPosts() {
         List<String> result = new ArrayList<>();
 
@@ -47,7 +46,6 @@ public class PostDao {
         return result;
     }
 
-    // Like a post
     public boolean likePost(String postId, long userId) {
         Document post = posts.find(eq("_id", new ObjectId(postId))).first();
 
